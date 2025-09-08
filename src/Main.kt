@@ -7,7 +7,7 @@ fun main() {
         EquilateralTriangle("Equilateral Triangle")
     )
 
-    // prompt user for input and set dimensions
+    // pprompt user for input and set dimensions
     for (shape in shapes) {
         when (shape) {
             is Square -> {
